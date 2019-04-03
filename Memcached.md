@@ -1,6 +1,6 @@
 In order to add memcached to your application follow this steps:
 
-Add this into the _Dockerfile_ with the following on the apt-get install step (`libmagickwand-dev` and `imagemagick`), for e.g.
+Add this into the _Dockerfile_ with the following **on the apt-get install step** (`libmagickwand-dev` and `imagemagick`), for e.g.
 
 ```
 ...
@@ -13,11 +13,11 @@ RUN apt-get update && apt-get install -y nano \
 ...
 ```
 
-And this into your _docker-compose.yml_ file:
+And this into your **services block** in _docker-compose.yml_ file:
 
-```
-memcached:
-    image: memcached:1.5-alpine
+```yaml
+  memcached:
+    image: memcached:alpine
     container_name: "${APP_SLUG}_memcached"
     restart: always
 ```
