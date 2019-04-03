@@ -1,6 +1,6 @@
 In order to add memcached to your application follow this steps:
 
-Add this into the _Dockerfile_ with the following on the apt-get install step `imagemagick`, for e.g.
+Add this into the _Dockerfile_ with the following on the apt-get install step (`libmagickwand-dev` and `imagemagick`), for e.g.
 
 ```
 ...
