@@ -7,7 +7,8 @@ Add this into the _Dockerfile_ with the following on the apt-get install step `i
 
 RUN apt-get update && apt-get install -y nano \
         zlib1g-dev libfreetype6-dev libjpeg-dev \
-        libmagickwand-dev imagemagick \
+        ...
+        libmagickwand-dev imagemagick && \
 
 ...
 ```
